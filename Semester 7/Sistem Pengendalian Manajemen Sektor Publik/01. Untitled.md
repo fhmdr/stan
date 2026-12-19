@@ -1,0 +1,94 @@
+```mermaid
+mindmap
+  root((Sistem Pengendalian Manajemen))
+    Bab 2 - Results Controls
+      Karakteristik Utama
+        Kontrol tidak langsung, fokus pada hasil
+        Otonomi tinggi & employee empowerment
+        Menciptakan meritokrasi
+        Cocok untuk organisasi terdesentralisasi
+        Risiko desentralisasi - infighting, biaya naik, korupsi
+      Masalah yang Diatasi
+        Preventif - Kurang arah, motivasi, keterbatasan personal
+        Detektif - Umpan balik sibernetik & management-by-exception
+      4 Elemen Utama
+        Dimensi Kinerja
+          Selaras kepentingan stakeholder & strategi
+          Prinsip what you measure is what you get
+          Hindari misalignment & multitasking problem
+        Pengukuran Kinerja
+          Finansial & non-finansial, objektif & subjektif
+          Bobot aditif atau multiplikatif, eksplisit atau implisit
+          Manajer menengah - jembatan target finansial ke operasional
+        Target Kinerja
+          Meningkatkan motivasi lewat tujuan jelas
+          Dasar evaluasi dan umpan balik
+        Penghargaan & Hukuman
+          Ekstrinsik - uang, bonus, promosi, pengakuan
+          Intrinsik - rasa pencapaian pribadi
+          Teori Ekspektansi - expectancy & valence
+      3 Syarat Efektivitas
+        Pengetahuan hasil yang diinginkan & tradeoffs
+        Controllability - karyawan mampu memengaruhi hasil
+        Pengukuran efektif
+          Presisi & reliabel
+          Objektif & bebas bias
+          Tepat waktu - timeliness
+          Mudah dipahami - understandability
+          Efisien secara biaya
+    Bab 3 - Action Controls
+      Karakteristik Utama
+        Kontrol paling langsung, fokus pada tindakan
+        Tujuan pencegahan & deteksi
+      4 Bentuk Utama
+        Behavioral Constraints
+          Fisik - kunci, password, CCTV, biometrik
+          Administratif - batas wewenang, pemisahan tugas, poka-yoke
+          Atasi masalah motivasi
+        Preaction Reviews
+          Tinjauan rencana & anggaran sebelum eksekusi
+          Atasi semua 3 masalah kontrol
+        Action Accountability
+          Aturan, SOP, pengawasan langsung, audit internal
+          Umumnya berbasis hukuman
+          Pencegahan & deteksi, atasi semua 3 masalah
+        Redundancy
+          Cadangan staf atau peralatan untuk tugas kritis
+          Biaya tinggi, atasi motivasi & keterbatasan personal
+      2 Syarat Efektivitas
+        Mengetahui tindakan yang diinginkan
+          Sulit pada tugas kompleks & penuh ketidakpastian
+        Mampu memastikan & melacak tindakan
+          Keandalan sistem & cegah management override
+          Tracking harus presisi, objektif, tepat waktu, dipahami
+    Bab 3 - Personnel Controls
+      Tujuan Utama
+        Mendorong self-monitoring & motivasi intrinsik
+        Klarifikasi ekspektasi
+        Memastikan kapabilitas & sumber daya
+      3 Cara Implementasi
+        Selection & Placement
+          Rekrutmen tepat sesuai keahlian & budaya
+          Background check & referensi
+        Training
+          Pelatihan formal & pendidikan lanjutan
+          Informal - mentoring, coaching, social learning
+        Job Design & Resourcing
+          Rancangan pekerjaan realistis
+          Sumber daya cukup - alat, informasi, waktu
+    Bab 3 - Cultural Controls
+      Tujuan Utama
+        Mendorong mutual monitoring & norma kelompok
+        Tidak mencolok, biaya rendah, minim efek samping
+        Risiko - budaya terlalu kuat picu inersia & blind spots
+      5 Cara Membentuk Budaya
+        Codes of Conduct
+          Kode etik, visi, misi, nilai inti
+        Group Rewards
+          Bonus tim, profit-sharing, kepemilikan saham
+        Intra-organizational Transfers
+          Rotasi karyawan lintas unit
+        Physical & Social Arrangements
+          Tata ruang kantor, dress code, kosakata khas
+        Tone at the Top
+          Keteladanan & konsistensi perilaku pimpinan
