@@ -2,11 +2,9 @@ filters:
   and:
     - file.inFolder("Semester 7")
     - file.ext == "md"
-
 formulas:
   mata_kuliah: file.folder.replace("Semester 7/", "")
-  tipe: 'if(file.name.contains("Mind") || file.name.contains("Untitled"), "Mind Map", "Catatan Kuliah")'
-
+  tipe: if(file.name.contains("Mind") || file.name.contains("Untitled"), "Mind Map", "Catatan Kuliah")
 properties:
   file.name:
     displayName: Catatan
@@ -16,7 +14,6 @@ properties:
     displayName: Tipe
   file.mtime:
     displayName: Terakhir Diubah
-
 views:
   - type: table
     name: Semua Catatan Semester 7
@@ -30,7 +27,6 @@ views:
     sort:
       - property: file.name
         direction: ASC
-
   - type: table
     name: Catatan Kuliah
     filters:
@@ -45,7 +41,6 @@ views:
         direction: ASC
       - property: file.name
         direction: ASC
-
   - type: table
     name: Mind Map
     filters:
