@@ -4,7 +4,7 @@ configuration:
   pageTitle: Obsidian
   pageTitleSuffix: " | Obsidian"
   locale: id-ID
-  baseUrl: fahmindra.github.io/obsidian
+  baseUrl: fhmdr.github.io/stan
   publishAssets: referenced
   ignorePatterns:
     - private
@@ -154,7 +154,7 @@ plugins:
     enabled: true
     options:
       links:
-        GitHub: https://github.com/fahmindra/obsidian
+        GitHub: https://github.com/fhmdr/stan
         Discord Community: null
 
 layout:
