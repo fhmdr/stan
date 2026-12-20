@@ -2,7 +2,6 @@ filters:
   and:
     - file.inFolder("Semester 7")
     - file.ext == "md"
-
 properties:
   title:
     displayName: Judul
@@ -14,7 +13,6 @@ properties:
     displayName: Sumber
   file.name:
     displayName: File
-
 views:
   - type: table
     name: Semua Catatan (Per Mata Kuliah)
@@ -31,7 +29,6 @@ views:
         direction: ASC
       - property: sumber
         direction: ASC
-
   - type: table
     name: Perkuliahan
     filters:
@@ -47,7 +44,6 @@ views:
         direction: ASC
       - property: date
         direction: ASC
-
   - type: table
     name: Antigravity
     filters:
@@ -63,7 +59,6 @@ views:
     sort:
       - property: date
         direction: ASC
-
   - type: table
     name: AI Studio
     filters:
@@ -79,7 +74,6 @@ views:
     sort:
       - property: date
         direction: ASC
-
   - type: table
     name: Terbaru
     order:
