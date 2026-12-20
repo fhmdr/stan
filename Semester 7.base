@@ -2,58 +2,94 @@ filters:
   and:
     - file.inFolder("Semester 7")
     - file.ext == "md"
-formulas:
-  mata_kuliah: file.folder.replace("Semester 7/", "")
-  tipe: if(file.name.contains("Mind") || file.name.contains("Untitled"), "Mind Map", "Catatan Kuliah")
+
 properties:
-  file.name:
-    displayName: Catatan
-  formula.mata_kuliah:
+  title:
+    displayName: Judul
+  date:
+    displayName: Tanggal
+  mata_kuliah:
     displayName: Mata Kuliah
-  formula.tipe:
-    displayName: Tipe
-  file.mtime:
-    displayName: Terakhir Diubah
+  sumber:
+    displayName: Sumber
+  file.name:
+    displayName: File
+
 views:
   - type: table
-    name: Semua Catatan Semester 7
+    name: Semua Catatan (Per Mata Kuliah)
     groupBy:
-      property: formula.mata_kuliah
+      property: mata_kuliah
       direction: ASC
     order:
+      - title
+      - date
+      - sumber
       - file.name
-      - formula.tipe
-      - file.mtime
     sort:
-      - property: file.name
+      - property: date
         direction: ASC
+      - property: sumber
+        direction: ASC
+
   - type: table
-    name: Catatan Kuliah
+    name: Perkuliahan
     filters:
       and:
-        - formula.tipe == "Catatan Kuliah"
+        - sumber == "Perkuliahan"
     order:
-      - formula.mata_kuliah
+      - mata_kuliah
+      - title
+      - date
       - file.name
-      - file.mtime
     sort:
-      - property: formula.mata_kuliah
+      - property: mata_kuliah
         direction: ASC
-      - property: file.name
+      - property: date
         direction: ASC
+
   - type: table
-    name: Mind Map
+    name: Antigravity
     filters:
       and:
-        - formula.tipe == "Mind Map"
+        - sumber == "Antigravity"
+    groupBy:
+      property: mata_kuliah
+      direction: ASC
     order:
-      - formula.mata_kuliah
+      - title
+      - date
       - file.name
-      - file.mtime
     sort:
-      - property: formula.mata_kuliah
+      - property: date
         direction: ASC
-      - property: file.name
+
+  - type: table
+    name: AI Studio
+    filters:
+      and:
+        - sumber == "AI Studio"
+    groupBy:
+      property: mata_kuliah
+      direction: ASC
+    order:
+      - title
+      - date
+      - file.name
+    sort:
+      - property: date
         direction: ASC
-  - type: list
-    name: View
+
+  - type: table
+    name: Terbaru
+    order:
+      - date
+      - mata_kuliah
+      - title
+      - sumber
+      - file.name
+    sort:
+      - property: date
+        direction: DESC
+      - property: mata_kuliah
+        direction: ASC
